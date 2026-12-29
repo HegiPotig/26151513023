@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mustafa Semih Fırat — İstanbul Yeni Yüzyıl Üniversitesi Bilgisayar Programcılığı öğrencisinin kişisel web sitesi.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<title>Ana Sayfa | Mustafa Semih Fırat</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<script>
+  // Koyu temayı sayfa çizilmeden uygula (beyaz parlamayı önler)
+  try { if (localStorage.getItem("tema") === "koyu") document.body.classList.add("koyu"); } catch (e) {}
+</script>
+
+<header class="site-header">
+  <div class="ust">
+    <a class="logo" href="index.html">semih<span>.</span></a>
+    <nav class="ana-menu" id="anaMenu" aria-label="Ana menü">
+      <a href="index.html" class="aktif">Ana Sayfa</a>
+      <a href="diger_sayfalar/hakkimda.html">Hakkımda</a>
+      <a href="diger_sayfalar/egitim.html">Eğitim</a>
+      <a href="diger_sayfalar/hedefler.html">Hedeflerim</a>
+      <a href="diger_sayfalar/iletisim.html">İletişim</a>
+    </nav>
+    <div class="ust-aksiyonlar">
+      <button id="temaBtn" class="buton-kucuk" type="button" aria-label="Tema değiştir">Koyu tema</button>
+      <button id="menuBtn" class="menu-ac buton-kucuk" type="button" aria-label="Menüyü aç veya kapat">Menü</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="etiket">BİLGİSAYAR PROGRAMCILIĞI ÖĞRENCİSİ</p>
+    <h1>Merhaba, ben <span>Mustafa Semih Fırat</span>.</h1>
+    <p class="giris">İstanbul Yeni Yüzyıl Üniversitesi'nde okuyorum. Lise eğitimimden gelen ağ işletmenliği ve siber güvenlik temelini yazılım ve web alanında geliştirerek ilerliyorum.</p>
+    <div class="hero-butonlar">
+      <a class="buton" href="diger_sayfalar/iletisim.html">Bana ulaş →</a>
+      <a class="buton buton-ikincil" href="https://github.com/hegipotig" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="bolum-baslik">
+      <p class="etiket">ÖNE ÇIKANLAR</p>
+      <h2>Çalışmalarım ve odak alanlarım</h2>
+    </div>
+    <div class="izgara-3">
+      <article class="panel hizli-link">
+        <div>
+          <div class="okul-meta"><span class="rozet rozet-aktif">Yayında</span></div>
+          <h3>Kişisel Web Sitesi</h3>
+          <p>HTML, CSS ve JavaScript kullanarak hazırladığım sade, çok sayfalı tanıtım sitesi.</p>
+        </div>
+        <a class="hizli-ok" href="https://github.com/hegipotig" target="_blank" rel="noopener noreferrer">GitHub'da gör →</a>
+      </article>
+
+      <article class="panel hizli-link">
+        <div>
+          <div class="okul-meta"><span class="rozet">Temel Alan</span></div>
+          <h3>Ağ & Siber Güvenlik</h3>
+          <p>Halil Rıfat Paşa MTAL eğitimimden gelen ağ işletmenliği ve güvenlik bilgilerini geliştiriyorum.</p>
+        </div>
+        <a class="hizli-ok" href="diger_sayfalar/egitim.html">Eğitim detayı →</a>
+      </article>
+
+      <article class="panel hizli-link">
+        <div>
+          <div class="okul-meta"><span class="rozet">Sırada</span></div>
+          <h3>İlk Uygulama Pratikleri</h3>
+          <p>Algoritma ve web derslerinde yaptığım yeni alıştırmaları düzenli olarak paylaşmayı hedefliyorum.</p>
+        </div>
+        <a class="hizli-ok" href="diger_sayfalar/hedefler.html">Hedefleri gör →</a>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-altbilgi">© <span id="altYil"></span> Mustafa Semih Fırat</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

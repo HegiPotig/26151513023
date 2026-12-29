@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mustafa Semih Fırat hakkında genel bilgiler, eğitim özeti ve ilgi alanları.">
+<link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<title>Hakkımda | Mustafa Semih Fırat</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<script>
+  // Koyu temayı sayfa çizilmeden uygula (beyaz parlamayı önler)
+  try { if (localStorage.getItem("tema") === "koyu") document.body.classList.add("koyu"); } catch (e) {}
+</script>
+
+<header class="site-header">
+  <div class="ust">
+    <a class="logo" href="../index.html">semih<span>.</span></a>
+    <nav class="ana-menu" id="anaMenu" aria-label="Ana menü">
+      <a href="../index.html">Ana Sayfa</a>
+      <a href="hakkimda.html" class="aktif">Hakkımda</a>
+      <a href="egitim.html">Eğitim</a>
+      <a href="hedefler.html">Hedeflerim</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <div class="ust-aksiyonlar">
+      <button id="temaBtn" class="buton-kucuk" type="button" aria-label="Tema değiştir">Koyu tema</button>
+      <button id="menuBtn" class="menu-ac buton-kucuk" type="button" aria-label="Menüyü aç veya kapat">Menü</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="sayfa-baslik">
+    <p class="etiket">HAKKIMDA</p>
+    <h1>Kısaca ben</h1>
+  </div>
+
+  <div class="panel" style="margin-bottom: 18px;">
+    <p style="font-size: 1.04rem; color: var(--yazi);">Adım Mustafa Semih Fırat. Lise eğitimimi Halil Rıfat Paşa Mesleki ve Teknik Anadolu Lisesi'nde Ağ İşletmenliği ve Siber Güvenlik alanında tamamladım. Şu an İstanbul Yeni Yüzyıl Üniversitesi Bilgisayar Programcılığı bölümünde öğrenim görüyorum ve kendimi yazılım, web ve güvenlik alanlarında adım adım geliştirmeye odaklanıyorum.</p>
+  </div>
+
+  <div class="izgara-2">
+    <div class="panel">
+      <p class="etiket">GENEL BİLGİ</p>
+      <div class="bilgi-listesi">
+        <div class="bilgi-satir">
+          <span class="bilgi-etiket">Şehir</span>
+          <span class="bilgi-deger">İstanbul, Türkiye</span>
+        </div>
+        <div class="bilgi-satir">
+          <span class="bilgi-etiket">Üniversite</span>
+          <span class="bilgi-deger">İstanbul Yeni Yüzyıl Üniversitesi</span>
+        </div>
+        <div class="bilgi-satir">
+          <span class="bilgi-etiket">Bölüm</span>
+          <span class="bilgi-deger">Bilgisayar Programcılığı</span>
+        </div>
+        <div class="bilgi-satir">
+          <span class="bilgi-etiket">Lise</span>
+          <span class="bilgi-deger">Halil Rıfat Paşa MTAL</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <p class="etiket">İLGİ ALANLARIM</p>
+      <h2>Odaklandığım konular</h2>
+      <div class="ilgi-etiketleri">
+        <span class="ilgi-cip">Bilgisayar Programlama</span>
+        <span class="ilgi-cip">Ağ İşletmenliği</span>
+        <span class="ilgi-cip">Siber Güvenlik</span>
+        <span class="ilgi-cip">Web Tasarımı</span>
+        <span class="ilgi-cip">Algoritma</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-altbilgi">© <span id="altYil"></span> Mustafa Semih Fırat</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

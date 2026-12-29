@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mustafa Semih Fırat'ın üniversite ve lise öğrenim geçmişi.">
+<link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<title>Eğitim | Mustafa Semih Fırat</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<script>
+  // Koyu temayı sayfa çizilmeden uygula (beyaz parlamayı önler)
+  try { if (localStorage.getItem("tema") === "koyu") document.body.classList.add("koyu"); } catch (e) {}
+</script>
+
+<header class="site-header">
+  <div class="ust">
+    <a class="logo" href="../index.html">semih<span>.</span></a>
+    <nav class="ana-menu" id="anaMenu" aria-label="Ana menü">
+      <a href="../index.html">Ana Sayfa</a>
+      <a href="hakkimda.html">Hakkımda</a>
+      <a href="egitim.html" class="aktif">Eğitim</a>
+      <a href="hedefler.html">Hedeflerim</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <div class="ust-aksiyonlar">
+      <button id="temaBtn" class="buton-kucuk" type="button" aria-label="Tema değiştir">Koyu tema</button>
+      <button id="menuBtn" class="menu-ac buton-kucuk" type="button" aria-label="Menüyü aç veya kapat">Menü</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="sayfa-baslik">
+    <p class="etiket">ÖĞRENİM GEÇMİŞİM</p>
+    <h1>Eğitim</h1>
+  </div>
+
+  <div class="okul-liste">
+    <article class="panel okul-kart">
+      <div class="okul-donem">Üniversite</div>
+      <div>
+        <div class="okul-meta">
+          <span class="rozet rozet-aktif">Devam Ediyor</span>
+        </div>
+        <h2>İstanbul Yeni Yüzyıl Üniversitesi</h2>
+        <p style="color:var(--yazi); font-weight:500;">Bilgisayar Programcılığı</p>
+        <p style="margin-top:4px; font-size:0.92rem;">İstanbul</p>
+      </div>
+    </article>
+
+    <article class="panel okul-kart">
+      <div class="okul-donem">Lise</div>
+      <div>
+        <div class="okul-meta">
+          <span class="rozet">Mezun</span>
+        </div>
+        <h2>Halil Rıfat Paşa Mesleki ve Teknik Anadolu Lisesi</h2>
+        <p style="color:var(--yazi); font-weight:500;">Ağ İşletmenliği ve Siber Güvenlik</p>
+        <p style="margin-top:4px; font-size:0.92rem;">İstanbul</p>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="site-altbilgi">© <span id="altYil"></span> Mustafa Semih Fırat</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

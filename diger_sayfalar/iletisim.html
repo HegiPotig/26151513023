@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mustafa Semih Fırat ile e-posta ve GitHub üzerinden iletişim kurun.">
+<link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<title>İletişim | Mustafa Semih Fırat</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<script>
+  // Koyu temayı sayfa çizilmeden uygula (beyaz parlamayı önler)
+  try { if (localStorage.getItem("tema") === "koyu") document.body.classList.add("koyu"); } catch (e) {}
+</script>
+
+<header class="site-header">
+  <div class="ust">
+    <a class="logo" href="../index.html">semih<span>.</span></a>
+    <nav class="ana-menu" id="anaMenu" aria-label="Ana menü">
+      <a href="../index.html">Ana Sayfa</a>
+      <a href="hakkimda.html">Hakkımda</a>
+      <a href="egitim.html">Eğitim</a>
+      <a href="hedefler.html">Hedeflerim</a>
+      <a href="iletisim.html" class="aktif">İletişim</a>
+    </nav>
+    <div class="ust-aksiyonlar">
+      <button id="temaBtn" class="buton-kucuk" type="button" aria-label="Tema değiştir">Koyu tema</button>
+      <button id="menuBtn" class="menu-ac buton-kucuk" type="button" aria-label="Menüyü aç veya kapat">Menü</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="sayfa-baslik">
+    <p class="etiket">İLETİŞİM</p>
+    <h1>Bana ulaş</h1>
+  </div>
+
+  <div class="izgara-2">
+    <div class="panel">
+      <form id="iletisimFormu">
+        <label>Adın <input type="text" id="mesajAd" placeholder="Adın soyadın" required></label>
+        <label>E-posta (isteğe bağlı) <input type="email" id="mesajEposta" placeholder="sen@ornek.com"></label>
+        <label>Mesajın <textarea id="mesajIcerik" rows="4" placeholder="Merhaba..." required></textarea></label>
+        <button type="submit">E-posta ile gönder</button>
+      </form>
+    </div>
+
+    <div class="panel" style="display:flex; flex-direction:column; gap:14px; justify-content:center;">
+      <p class="etiket">DOĞRUDAN BAĞLANTILAR</p>
+      <div class="baglanti-satir">
+        <div>
+          <p style="font-size:0.78rem; color:var(--soluk);">E-posta</p>
+          <span class="baglanti-deger">semihfirat6934@gmail.com</span>
+        </div>
+        <button type="button" class="buton-ikincil buton-kucuk" id="epostaKopyalaBtn">Kopyala</button>
+      </div>
+      <div class="baglanti-satir">
+        <div>
+          <p style="font-size:0.78rem; color:var(--soluk);">GitHub</p>
+          <span class="baglanti-deger">github.com/hegipotig</span>
+        </div>
+        <a class="buton buton-ikincil buton-kucuk" href="https://github.com/hegipotig" target="_blank" rel="noopener noreferrer">Profile git →</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-altbilgi">© <span id="altYil"></span> Mustafa Semih Fırat</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../js/script.js"></script>
+</body>
+</html>

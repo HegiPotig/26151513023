@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mustafa Semih Fırat'ın yazılım, web ve siber güvenlik öğrenme hedefleri.">
+<link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<title>Hedeflerim | Mustafa Semih Fırat</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<script>
+  // Koyu temayı sayfa çizilmeden uygula (beyaz parlamayı önler)
+  try { if (localStorage.getItem("tema") === "koyu") document.body.classList.add("koyu"); } catch (e) {}
+</script>
+
+<header class="site-header">
+  <div class="ust">
+    <a class="logo" href="../index.html">semih<span>.</span></a>
+    <nav class="ana-menu" id="anaMenu" aria-label="Ana menü">
+      <a href="../index.html">Ana Sayfa</a>
+      <a href="hakkimda.html">Hakkımda</a>
+      <a href="egitim.html">Eğitim</a>
+      <a href="hedefler.html" class="aktif">Hedeflerim</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <div class="ust-aksiyonlar">
+      <button id="temaBtn" class="buton-kucuk" type="button" aria-label="Tema değiştir">Koyu tema</button>
+      <button id="menuBtn" class="menu-ac buton-kucuk" type="button" aria-label="Menüyü aç veya kapat">Menü</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="sayfa-baslik">
+    <p class="etiket">ADIM ADIM</p>
+    <h1>Öğrenme hedeflerim</h1>
+  </div>
+
+  <div class="izgara-2">
+    <article class="panel">
+      <div class="okul-meta"><span class="rozet rozet-aktif">Devam Ediyor</span></div>
+      <h2>Programlama Temelleri</h2>
+      <p>Algoritma kurma, koşul yapıları ve döngü mantığını sağlam bir şekilde oturtmak.</p>
+    </article>
+    <article class="panel">
+      <div class="okul-meta"><span class="rozet rozet-aktif">Devam Ediyor</span></div>
+      <h2>Web Tasarımı (HTML & CSS)</h2>
+      <p>Telefon ve bilgisayar ekranlarına uyumlu, sade ve düzenli web sayfaları hazırlamak.</p>
+    </article>
+    <article class="panel">
+      <div class="okul-meta"><span class="rozet">Geliştiriliyor</span></div>
+      <h2>Ağ & Siber Güvenlik</h2>
+      <p>Lisede edindiğim ağ işletmenliği ve güvenlik temelini yeni bilgilerle pekiştirmek.</p>
+    </article>
+    <article class="panel">
+      <div class="okul-meta"><span class="rozet">Sırada</span></div>
+      <h2>JavaScript & Uygulama Pratiği</h2>
+      <p>Hazırladığım sayfalara etkileşim ekleyerek GitHub üzerinde düzenli çalışmalar paylaşmak.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-altbilgi">© <span id="altYil"></span> Mustafa Semih Fırat</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
